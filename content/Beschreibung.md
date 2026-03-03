@@ -1,24 +1,40 @@
 ---
-featured_image: "/images/302 Netz.JPG"
-alt: "Vogelschutznetz in blau, hängend vor Beerenstrauch"
+featured_image: "/images/Sichtschutz_01.jpg" 
+alt: "Sichtschutznetz in grün, an einem Zaun"
 weight: 1
 read_more_copy: "Lesen Sie mehr auf unserer Website"
-link: "https://agro-flor.com/vogelschutznetz.html"
+link: "https://agro-flor.com/sichtschutznetze.html"
 
 ---
-# Vogelschutznetze
+<style>
+  table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+  th, td { border: 1px solid #cccccc; padding: 10px; text-align: left; }
+  th { background-color: #f2f2f2; }
+</style>
+# Sichtschutznetze
 
-- Vogelschutznetze für Kirschen, Beeren, Trauben, Ernte
-- Vogelschutznetze für Hühnerauslauf, Schutz gegen Greifvögel, Einhalten der Stallpflicht
-- Vogelschutznetze als Teichschutznetz
+- Sichtschutz für Garten, Balkon und Terrasse
+- Möglichkeiten zur Befestigung mit PVC-verstärktem Saum und Metallösen
+- individuelle Größen möglich (auch bedruckbar)
+
+| Artikel           | 3.100          | 3.203          | 3.622                                |
+| :---------------- | :------------- | :------------- | :----------------------------------- |
+| **Schattierwert** | 84%            | 73%            | 70 - 80 %                            |
+| **Gewicht**       | 250 g/m²       | 160 g/m²       | 190 g/m²                             |
+| **Breite(n)**     | 1\|1,5\|2\|3 m | 1\|1,5\|2\|3 m | 1\|1,5\|2\|3 m                       |
+| **Länge(n)**      | 100 m          | 100 m          | 100 m                                |
+| **Farbe(n)**      | grün           | grün           | weiß\|schwarz\|grau\|anthrazit\|grün |
 
 
 
-| **Artikel**      | 1.301             | 1.302                   | 1.303                       |
-| :--------------- | :---------------- | :---------------------- | :-------------------------- |
-| **Maschenweite** | 20 x 20 mm        | 25 x 25 mm              | 30 x 30 mm                  |
-| **Gewicht**      | 34 g/m²           | 27 g/m²                 | 23 g/m²                     |
-| **Breite(n)**    | 4 / 8 / 12 / 16 m | 4 / 8 / 12 / 16 / 20 m  | 4 / 8 / 12 / 16 / 20 / 24 m |
-| **Länge(n)**     | 200 m             | 200 m                   | 200 m                       |
-| **Farbe(n)**     | grün              | grün (blau auf Anfrage) | grün / blau                 |
+# Sichtschutz mit Knopflochleiste
+
+- die gewirkten Knopflochleisten bilden eine ideale Befestigungsmöglichkeit mit Kabelbindern
+
+| Artikel           | 215.7      | 215.7                 |
+| :---------------- | :--------- | :-------------------- |
+| **Schattierwert** | 80%        | 80%                   |
+| **Breite(n)**     | 1,0\|1,2 m | 1\|1,2\|1,5\|1,8\|2 m |
+| **Länge(n)**      | 5 / 10 m   | 25 / 50 m             |
+| **Farbe(n)**      | dunkelgrün | dunkelgrün            |
 

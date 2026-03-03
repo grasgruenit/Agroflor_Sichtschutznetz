@@ -1,7 +1,7 @@
 ---
 weight: 4
-featured_image: "/images/Vogelschutz Baum.jpg"
-alt: "grünes Vogelschutznetz auf Bäumen"
+featured_image: "/images/622 Sichtschutz_02.jpg"
+alt: "Balkon mit anthrazit Sichtschutznetz"
 read_more_copy: "Zu unserem Onlineshop"
 link: "https://agroflor.shop/"
 ---

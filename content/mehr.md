@@ -6,15 +6,13 @@ read_more_copy:
 
 ---
 
-**Eigenschaften Vogelschutznetz**
+**Eigenschaften Sichtschutz**
 
-- Schutzfaktor 100 %
+- UV-stabilisiert
 - umweltfreundliches, reißfestes PE-Material
-- tierschutzgerecht
 - wetter-, wasser- und säurebeständig
 - unempfindlich von -30 °C bis +70 °C
+- UV-stabilisiert
 - farbecht und formstabil
+- auch vielfarbig digital bedruckbar
 - mehrjährig einsetzbar
-- absolut gleichmäßige Maschen
-- Verlegen und Einholen in kürzester Zeit
-- Maschenbreiten von 12 bis 30 mm

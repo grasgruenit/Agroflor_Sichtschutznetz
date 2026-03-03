@@ -1,9 +1,8 @@
 ---
-title: "Hochwertige AGROFLOR Vogelschutznetze"
-description: "Zum Schutz Ihrer Früchte, robust, individuelle Grössen, langlebig, direkt vom Hersteller"
-featured_image: "/images/Weinberg.jpg"
+title: "Hochwertige AGROFLOR Sichtschutznetze"
+description: "Optimaler Sichtschutz für Garten, Balkon und Terrasse – langlebig, UV-stabilisiert, direkt vom Hersteller"
+featured_image: "/images/622 Sichtschutz_Start.jpg"
 ---
-Schützen Sie Ihre Früchte zuverlässig mit hochwertigen Vogelschutznetzen direkt vom Hersteller. Unsere robusten und langlebigen Netze schützen Kirschen, Beeren, Wein und andere Kulturen effektiv vor Vogelfraß.
+AGROFLOR Sichtschutznetze überzeugen durch höchste Qualität, extreme Reißfestigkeit und lange Lebensdauer.
 
-Dank verschiedener Maschenweiten und zahlreicher lagernder Größen bieten wir für jede Kultur die passende Lösung – gerne auch individuell auf Anfrage.
-
+Sie bieten zuverlässigen Sicht- und Windschutz und sorgen für mehr Privatsphäre im Garten, auf der Terrasse oder entlang von Zäunen.

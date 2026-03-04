@@ -6,7 +6,7 @@ read_more_copy:
 
 ---
 
-**Eigenschaften Sichtschutz**
+**Eigenschaften Balkon- und Sichtschutz**
 
 - UV-stabilisiert
 - umweltfreundliches, reißfestes PE-Material
